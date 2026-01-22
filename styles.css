@@ -16,15 +16,34 @@ body{
   border-radius:56px;
 
 }
+/* Button with a shaped (rounded) border and subtle depth */
 #btn{
-  color:blue;
+  display:inline-block;
+  padding:14px 28px;
   font-size:100px;
-  font-weight:bold;
+  font-weight:700;
   font-family: 'Poppins', sans-serif;
+  color:#ffffff;
+  background: linear-gradient(135deg,#4facfe 0%,#00f2fe 100%);
+  border-radius:32px;
+  border:2px solid rgba(255,255,255,0.35);
+  box-shadow:0 8px 20px rgba(31,41,55,0.14), inset 0 -3px 0 rgba(255,255,255,0.06);
+  cursor:pointer;
+  transition: transform .14s ease, box-shadow .14s ease, filter .14s ease;
 }
+
+#btn:focus{
+  outline:none;
+  box-shadow:0 0 0 6px rgba(79,172,254,0.12);
+}
+
 button:hover{
-  background-color:green;
+  transform:translateY(-3px);
+  box-shadow:0 14px 34px rgba(31,41,55,0.18);
+  filter:brightness(1.03);
 }
+
+/* Preserve existing background image and full-viewport layout */
 body {
   background-image: url("download.jpg");
   background-size: cover;
